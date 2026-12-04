@@ -305,7 +305,7 @@ admissionWebhooks:
     image:
       registry: ghcr.io
       repository: jkroepke/kube-webhook-certgen
-      tag: 1.11.1
+      tag: 1.11.2
       sha: ""
       pullPolicy: IfNotPresent
     resources: {}

@@ -16,7 +16,7 @@ keywords:
   - network
   - ebpf
 type: application
-version: 0.11.4
+version: 0.11.5
 # renovate: github=ceems-dev/ceems
 appVersion: 0.16.3
 home: https://ceems-dev.github.io/helm-charts/
