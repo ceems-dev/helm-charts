@@ -10,6 +10,44 @@ entries:
           url: https://github.com/ceems-dev/ceems
     apiVersion: v2
     appVersion: 0.16.3
+    created: "2026-12-04T03:29:36.210376293Z"
+    description: A Helm chart for deploying CEEMS API server
+    digest: cefa8f03581b8f1dac6fb506b16e06f1698d6c41f4be3535de04090838509e35
+    home: https://ceems-dev.github.io/helm-charts/
+    icon: https://raw.githubusercontent.com/ceems-dev/ceems/main/website/static/img/logo.png
+    keywords:
+    - ceems-api-server
+    - ceems
+    - monitoring
+    - gpu
+    - nvidia
+    - amd
+    - energy
+    - emissions
+    - performance
+    - io
+    - network
+    - ebpf
+    maintainers:
+    - email: mahendra.paipuri@gmail.com
+      name: mahendrapaipuri
+      url: https://github.com/mahendrapaipuri
+    name: ceems-api-server
+    sources:
+    - https://github.com/ceems-dev/helm-charts
+    type: application
+    urls:
+    - https://github.com/ceems-dev/helm-charts/releases/download/ceems-api-server-0.11.5/ceems-api-server-0.11.5.tgz
+    version: 0.11.5
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/ceems-dev/helm-charts
+        - name: Upstream Project
+          url: https://github.com/ceems-dev/ceems
+    apiVersion: v2
+    appVersion: 0.16.3
     created: "2026-11-16T00:22:34.167209479Z"
     description: A Helm chart for deploying CEEMS API server
     digest: 320b6b3811811272c2ada260283f956e70fe456b35866dd60790bb56adc2aa75
@@ -12932,4 +12970,4 @@ entries:
     urls:
     - https://github.com/ceems-dev/helm-charts/releases/download/kube-ceems-0.1.1/kube-ceems-0.1.1.tgz
     version: 0.1.1
-generated: "2026-11-27T15:41:13.154098728Z"
+generated: "2026-12-04T03:29:36.210935512Z"
