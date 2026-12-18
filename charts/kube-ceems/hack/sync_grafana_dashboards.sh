@@ -4,7 +4,7 @@
 
 # Git ref of ceems repo
 # renovate: git-refs=https://github.com/ceems-dev/ceems branch=main
-REF=248b01e2d69ed1fedf8969479da22c4696e22f0a
+REF=8a4e5bdd5522c53d4d39ceb3d12c0b243f48a7c1
 
 # Get script directory
 SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" &>/dev/null && pwd)
