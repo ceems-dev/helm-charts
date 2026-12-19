@@ -3281,6 +3281,70 @@ entries:
           url: https://github.com/ceems-dev/ceems
     apiVersion: v2
     appVersion: 0.16.3
+    created: "2026-12-19T06:21:22.145399277Z"
+    dependencies:
+    - condition: ceemsExporter.enabled
+      name: ceems-exporter
+      repository: https://ceems-dev.github.io/helm-charts
+      version: 0.9.3
+    - condition: ceemsAPIServer.enabled
+      name: ceems-api-server
+      repository: https://ceems-dev.github.io/helm-charts
+      version: 0.11.6
+    - condition: ceemsLB.enabled
+      name: ceems-lb
+      repository: https://ceems-dev.github.io/helm-charts
+      version: 0.9.3
+    - condition: kubePrometheusStack.enabled
+      name: kube-prometheus-stack
+      repository: https://prometheus-community.github.io/helm-charts
+      version: 93.11.*
+    - condition: pyroscopeServer.enabled
+      name: pyroscope
+      repository: https://grafana.github.io/helm-charts
+      version: 2.5.1
+    description: A Helm chart for deploying CEEMS
+    digest: d6626b408db324619259d86c9b52b051dbe4314e3d6ca9c11940b284d7ee459a
+    home: https://ceems-dev.github.io/helm-charts/
+    icon: https://raw.githubusercontent.com/ceems-dev/ceems/main/website/static/img/logo.png
+    keywords:
+    - ceems-exporter
+    - ceems-api-server
+    - ceems-lb
+    - prometheus
+    - grafana
+    - exporter
+    - ceems
+    - monitoring
+    - gpu
+    - nvidia
+    - amd
+    - energy
+    - emissions
+    - performance
+    - io
+    - network
+    - ebpf
+    maintainers:
+    - email: mahendra.paipuri@gmail.com
+      name: mahendrapaipuri
+      url: https://github.com/mahendrapaipuri
+    name: kube-ceems
+    sources:
+    - https://github.com/ceems-dev/helm-charts
+    type: application
+    urls:
+    - https://github.com/ceems-dev/helm-charts/releases/download/kube-ceems-1.63.1/kube-ceems-1.63.1.tgz
+    version: 1.63.1
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/ceems-dev/helm-charts
+        - name: Upstream Project
+          url: https://github.com/ceems-dev/ceems
+    apiVersion: v2
+    appVersion: 0.16.3
     created: "2026-12-18T17:25:17.117239922Z"
     dependencies:
     - condition: ceemsExporter.enabled
@@ -13136,4 +13200,4 @@ entries:
     urls:
     - https://github.com/ceems-dev/helm-charts/releases/download/kube-ceems-0.1.1/kube-ceems-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-19T03:17:47.212376922Z"
+generated: "2026-12-19T06:21:22.145636812Z"
